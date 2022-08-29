@@ -15,8 +15,8 @@ error --> IOInterface
 
 battery --> error
 
-error --> OLED
+error --> OLEDDriver
 
-OLED <--> Hardware
+OLEDDriver <--> Hardware
 IOInterface <--> Hardware
 ```
