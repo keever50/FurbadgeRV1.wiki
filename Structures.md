@@ -7,7 +7,7 @@ graph TD;
 
 
 
-## Libraries
+## Library flow
 ```mermaid
 graph TD;
 battery-->IOInterface;
