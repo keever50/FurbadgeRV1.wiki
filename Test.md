@@ -17,4 +17,6 @@ battery-->error;
 
 error-->OLED;
 
+OLED-->Hardware;
+IOInterface-->Hardware;
 ```
