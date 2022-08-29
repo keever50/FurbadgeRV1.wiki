@@ -10,13 +10,13 @@ graph TD;
 ## Library flow
 ```mermaid
 graph TD;
-battery-->IOInterface;
+battery<-->IOInterface;
 error-->IOInterface;
 
 battery-->error;
 
 error-->OLED;
 
-OLED-->Hardware;
-IOInterface-->Hardware;
+OLED<-->Hardware;
+IOInterface<-->Hardware;
 ```
